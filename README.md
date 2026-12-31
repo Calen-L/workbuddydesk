@@ -8,11 +8,11 @@ BuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 OpenAI 
 
 | 版本 | 安装平台 | 直接下载 | 文件校验 |
 | --- | --- | --- | --- |
-| [桌面版 1.1.6](https://github.com/Calen-L/buddydesk-releases/releases/tag/v1.1.6) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/buddydesk-releases/releases/download/v1.1.6/BuddyDesk-Setup-1.1.6-x64.exe) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/v1.1.6/BuddyDesk-Setup-1.1.6-x64.exe.sha256) |
-| [服务器版 1.0.1](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.1) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.1/BuddyDesk-Server-1.0.1-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.1/BuddyDesk-Server-1.0.1-linux.tar.gz.sha256) |
-| [服务器版 1.0.1](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.1) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.1/BuddyDesk-Server-Setup-1.0.1-x64.exe) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.1/BuddyDesk-Server-Setup-1.0.1-x64.exe.sha256) |
+| [桌面版 1.1.7](https://github.com/Calen-L/buddydesk-releases/releases/tag/v1.1.7) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/buddydesk-releases/releases/download/v1.1.7/BuddyDesk-Setup-1.1.7-x64.exe) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/v1.1.7/BuddyDesk-Setup-1.1.7-x64.exe.sha256) |
+| [服务器版 1.0.2](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.2) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.2/BuddyDesk-Server-1.0.2-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.2/BuddyDesk-Server-1.0.2-linux.tar.gz.sha256) |
+| [服务器版 1.0.2](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.2) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.2/BuddyDesk-Server-Setup-1.0.2-x64.exe) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.2/BuddyDesk-Server-Setup-1.0.2-x64.exe.sha256) |
 
-[桌面版安装](#桌面版安装) · [服务器版部署](#服务器版部署) · [下载完整部署教程](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.1/BuddyDesk-Server-1.0.1-Deploy.md) · [全部版本](https://github.com/Calen-L/buddydesk-releases/releases)
+[桌面版安装](#桌面版安装) · [服务器版部署](#服务器版部署) · [下载完整部署教程](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.2/BuddyDesk-Server-1.0.2-Deploy.md) · [全部版本](https://github.com/Calen-L/buddydesk-releases/releases)
 
 > Windows 安装包使用自签名证书，系统可能提示未知发布者。请确认发布账号为 **Calen-L**，并在安装前[核对文件摘要](#安装包校验)。Linux x64 已在 WSL 中试装，ARM64 尚未实机验证。
 
@@ -27,6 +27,13 @@ BuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 OpenAI 
 | 访问控制 | 按本机网关的 API Key 设置校验 | 对外调用必须使用已启用的模型 API Key |
 | 关闭网关 | 停止本机网关，可在客户端重新启动 | 暂停对外调用，管理网页保持在线，可随时恢复 |
 | 版本更新 | 在客户端检查、下载并一键安装 | 在网页检查和下载对应平台的安装包，手动升级 |
+
+### 本次更新
+
+- **模型目录**可为单个模型选择上下文窗口。点击「批量操作与参数」展开「最大输出」列，选择默认值即可恢复。这些参数供客户端读取，上游实际能力保持不变。
+- **请求保护**默认关闭。在「设置 → 模型与路由」中可按 API Key 和账号设置请求数与估算输入 Token 限额。默认 Python 网关支持仅告警或超限返回 429，建议先观察日志再开启拒绝模式。
+- **调用稳定性**修复工具调用后流式响应中断、代理更换后健康状态残留，以及慢速模式排队和模型选择问题。路由调度可查看近 24 小时统计。
+- **桌面更新**安装 1.1.7 后，后续更新可复用本地缓存。未命中缓存时自动下载完整包。
 
 ## 桌面版安装
 
@@ -46,7 +53,7 @@ BuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 OpenAI 
 **Linux** 需要 Python 3.9 或更高版本，含 `ssl` 和 `sqlite3`。无需桌面环境。在存放压缩包的目录中执行以下命令。
 
 ```sh
-tar -xzf BuddyDesk-Server-1.0.1-linux.tar.gz
+tar -xzf BuddyDesk-Server-1.0.2-linux.tar.gz
 cd BuddyDesk-Server
 sh install.sh
 "$HOME/.local/opt/buddydesk-server/start.sh"
@@ -76,7 +83,7 @@ systemctl --user status buddydesk-server
 ssh -N -L 8790:127.0.0.1:8790 用户名@服务器地址
 ```
 
-保持 SSH 连接，在自己电脑的浏览器打开 `http://127.0.0.1:8790`。如需长期使用独立管理域名，请参考[受限 HTTPS 管理站点配置](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.1)。
+保持 SSH 连接，在自己电脑的浏览器打开 `http://127.0.0.1:8790`。如需长期使用独立管理域名，请参考[受限 HTTPS 管理站点配置](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.2)。
 
 ### 3. 配置公网 API
 
@@ -98,7 +105,7 @@ location /v1/ {
 }
 ```
 
-反向代理在容器或另一台主机上时，`127.0.0.1` 指向代理自身。请按[完整部署教程](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.1)配置网关私有地址和访问限制。
+反向代理在容器或另一台主机上时，`127.0.0.1` 指向代理自身。请按[完整部署教程](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.2)配置网关私有地址和访问限制。
 
 </details>
 
@@ -127,7 +134,7 @@ Get-FileHash .\BuddyDesk-*.exe -Algorithm SHA256
 **Linux** 同时下载压缩包和对应的 `.sha256` 文件，放在同一目录。
 
 ```sh
-sha256sum -c BuddyDesk-Server-1.0.1-linux.tar.gz.sha256
+sha256sum -c BuddyDesk-Server-1.0.2-linux.tar.gz.sha256
 ```
 
 ## 更新与备份
