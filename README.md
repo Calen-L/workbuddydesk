@@ -8,7 +8,7 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 
 | 版本 | 安装平台 | 直接下载 | 文件校验 |
 | --- | --- | --- | --- |
-| [桌面版 1.1.9](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.9) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.9/WorkBuddyDesk-Setup-1.1.9-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.9/WorkBuddyDesk-Setup-1.1.9-x64.exe.sha256) |
+| [桌面版 1.1.10](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.10) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.10/WorkBuddyDesk-Setup-1.1.10-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.10/WorkBuddyDesk-Setup-1.1.10-x64.exe.sha256) |
 | [服务器版 1.0.3](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz.sha256) |
 | [服务器版 1.0.3](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe.sha256) |
 
@@ -28,9 +28,9 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 | 关闭网关 | 停止本机网关，可在客户端重新启动 | 暂停对外调用，管理网页保持在线，可随时恢复 |
 | 版本更新 | 在客户端检查、下载并一键安装 | 在网页检查和下载对应平台的安装包，手动升级 |
 
-### 桌面版 1.1.9 更新
+### 桌面版 1.1.10 更新
 
-- 客户端现直接访问 [Calen-L/workbuddydesk](https://github.com/Calen-L/workbuddydesk)。原 1.1.7 和 1.1.8 用户可点击右下角「检查更新 → 一键更新」，无需先安装中间版本。
+- 点击右下角「检查更新 → 一键更新」即可从 1.1.7、1.1.8 或 1.1.9 直接升级。升级后自动合并桌面和开始菜单中的旧版默认快捷方式，并刷新图标。原来没有桌面图标的用户不会新增图标。
 - 更新时优先复用本地安装包缓存。缓存完整且保留原安装目录时，可在「设置 → 系统与维护 → 历史版本」恢复升级前的桌面版。恢复时保留当前账号、配置和用量。
 - 发布页保留 BuddyDesk 旧文件名供旧客户端使用，两个名称的安装包内容一致。内置网关仍为 v2.9.6，服务器版仍为 1.0.3。
 
