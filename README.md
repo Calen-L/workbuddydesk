@@ -8,11 +8,11 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 
 | 版本 | 安装平台 | 直接下载 | 文件校验 |
 | --- | --- | --- | --- |
-| [桌面版 1.1.12](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.12) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.12/WorkBuddyDesk-Setup-1.1.12-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.12/WorkBuddyDesk-Setup-1.1.12-x64.exe.sha256) |
-| [服务器版 1.0.4](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.4) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.4/WorkBuddyDesk-Server-1.0.4-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.4/WorkBuddyDesk-Server-1.0.4-linux.tar.gz.sha256) |
-| [服务器版 1.0.4](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.4) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.4/WorkBuddyDesk-Server-Setup-1.0.4-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.4/WorkBuddyDesk-Server-Setup-1.0.4-x64.exe.sha256) |
+| [桌面版 1.1.13](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.13) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.13/WorkBuddyDesk-Setup-1.1.13-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.13/WorkBuddyDesk-Setup-1.1.13-x64.exe.sha256) |
+| [服务器版 1.1.13](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.1.13) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.1.13/WorkBuddyDesk-Server-1.1.13-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.1.13/WorkBuddyDesk-Server-1.1.13-linux.tar.gz.sha256) |
+| [服务器版 1.1.13](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.1.13) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.1.13/WorkBuddyDesk-Server-Setup-1.1.13-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.1.13/WorkBuddyDesk-Server-Setup-1.1.13-x64.exe.sha256) |
 
-[桌面版安装](#桌面版安装) · [服务器版部署](#服务器版部署) · [下载完整部署教程](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.4/WorkBuddyDesk-Server-1.0.4-Deploy.md) · [全部版本](https://github.com/Calen-L/workbuddydesk/releases)
+[桌面版安装](#桌面版安装) · [服务器版部署](#服务器版部署) · [下载完整部署教程](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.1.13/WorkBuddyDesk-Server-1.1.13-Deploy.md) · [全部版本](https://github.com/Calen-L/workbuddydesk/releases)
 
 > Windows 安装包使用自签名证书，系统可能提示未知发布者。请确认发布账号为 **Calen-L**，并在安装前[核对文件摘要](#安装包校验)。Linux x64 已在 WSL 中试装，ARM64 尚未实机验证。
 
@@ -28,15 +28,13 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 | 关闭网关 | 停止本机网关，可在客户端重新启动 | 暂停对外调用，管理网页保持在线，可随时恢复 |
 | 版本更新 | 在客户端检查、下载并一键安装 | 在网页检查和下载对应平台的安装包，手动升级 |
 
-### 桌面版 1.1.12 和服务器版 1.0.4 更新
+### WorkBuddyDesk 1.1.13 更新
 
-两端同步网关 v2.9.7，保留定制控制台和各自的更新方式。
+从本版起，桌面版、服务器版和内置网关共用一个版本号。安装程序、状态栏和更新窗口统一显示 **1.1.13**。更新记录和恢复选项仍显示原来的版本号。
 
-- 「接入」支持为每个 API Key 选择对话、仅媒体或全部模型。原有 Key 默认列出对话模型。
-- 「设置」新增可选的推理直连，默认关闭。登录、刷新和签到仍使用原代理。
-- 修复国内版 Linux 模式登录与模型目录刷新，目录遇到异常账号时自动尝试其他候选。桌面 Go 内核修复 Hermes 工具调用后的兼容问题。
-- 桌面版从 1.1.11 发起一键更新后，可在「检查更新 → 更新记录」查看实际下载量、耗时、增量复用率和回退情况。旧文件名的附件供早期版本使用，内容与新名安装包一致。
-- 服务器版从正式版 1.0.3 原目录升级时会保留可校验的程序快照。升级前请先备份数据。
+- **桌面版** 1.1.0 及以上可在右下角点击「检查更新 → 一键更新」，无需逐版安装。使用 1.1.11 及以上版本发起更新时，可在「更新记录」查看实际下载量、耗时、增量复用率和是否回退到全量下载。
+- **服务器版** 可从 1.0.4 直接升级。请先备份 `data` 并停服，再将对应平台的服务器版安装到原目录。安装程序会为匹配的 1.0.4 正式版保留可恢复的程序快照。
+- 旧名 BuddyDesk 附件供早期客户端检查更新使用，内容与同平台的 WorkBuddyDesk 安装包一致。手动安装时只需下载上表中的一份。
 
 ## 桌面版安装
 
@@ -56,7 +54,7 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 **Linux** 需要 Python 3.9 或更高版本，含 `ssl` 和 `sqlite3`。无需桌面环境。在存放压缩包的目录中执行以下命令。
 
 ```sh
-tar -xzf WorkBuddyDesk-Server-1.0.4-linux.tar.gz
+tar -xzf WorkBuddyDesk-Server-1.1.13-linux.tar.gz
 cd WorkBuddyDesk-Server
 sh install.sh
 "$HOME/.local/opt/buddydesk-server/start.sh"
@@ -86,7 +84,7 @@ systemctl --user status buddydesk-server
 ssh -N -L 8790:127.0.0.1:8790 用户名@服务器地址
 ```
 
-保持 SSH 连接，在自己电脑的浏览器打开 `http://127.0.0.1:8790`。如需长期使用独立管理域名，请参考[受限 HTTPS 管理站点配置](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.4)。
+保持 SSH 连接，在自己电脑的浏览器打开 `http://127.0.0.1:8790`。如需长期使用独立管理域名，请参考[受限 HTTPS 管理站点配置](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.1.13)。
 
 ### 3. 配置公网 API
 
@@ -108,7 +106,7 @@ location /v1/ {
 }
 ```
 
-反向代理在容器或另一台主机上时，`127.0.0.1` 指向代理自身。请按[完整部署教程](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.4)配置网关私有地址和访问限制。
+反向代理在容器或另一台主机上时，`127.0.0.1` 指向代理自身。请按[完整部署教程](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.1.13)配置网关私有地址和访问限制。
 
 </details>
 
@@ -137,7 +135,7 @@ Get-FileHash .\WorkBuddyDesk-*.exe -Algorithm SHA256
 **Linux** 同时下载压缩包和对应的 `.sha256` 文件，放在同一目录。
 
 ```sh
-sha256sum -c WorkBuddyDesk-Server-1.0.4-linux.tar.gz.sha256
+sha256sum -c WorkBuddyDesk-Server-1.1.13-linux.tar.gz.sha256
 ```
 
 ## 更新与备份
