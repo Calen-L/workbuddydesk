@@ -8,11 +8,11 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 
 | 版本 | 安装平台 | 直接下载 | 文件校验 |
 | --- | --- | --- | --- |
-| [桌面版 1.1.8](https://github.com/Calen-L/buddydesk-releases/releases/tag/v1.1.8) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/buddydesk-releases/releases/download/v1.1.8/WorkBuddyDesk-Setup-1.1.8-x64.exe) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/v1.1.8/WorkBuddyDesk-Setup-1.1.8-x64.exe.sha256) |
-| [服务器版 1.0.3](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.3) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz.sha256) |
-| [服务器版 1.0.3](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.3) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe) | [SHA-256](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe.sha256) |
+| [桌面版 1.1.8](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.8) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.8/WorkBuddyDesk-Setup-1.1.8-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.8/WorkBuddyDesk-Setup-1.1.8-x64.exe.sha256) |
+| [服务器版 1.0.3](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz.sha256) |
+| [服务器版 1.0.3](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe.sha256) |
 
-[桌面版安装](#桌面版安装) · [服务器版部署](#服务器版部署) · [下载完整部署教程](https://github.com/Calen-L/buddydesk-releases/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-Deploy.md) · [全部版本](https://github.com/Calen-L/buddydesk-releases/releases)
+[桌面版安装](#桌面版安装) · [服务器版部署](#服务器版部署) · [下载完整部署教程](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-Deploy.md) · [全部版本](https://github.com/Calen-L/workbuddydesk/releases)
 
 > Windows 安装包使用自签名证书，系统可能提示未知发布者。请确认发布账号为 **Calen-L**，并在安装前[核对文件摘要](#安装包校验)。Linux x64 已在 WSL 中试装，ARM64 尚未实机验证。
 
@@ -30,7 +30,7 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 
 ### 本次更新
 
-- BuddyDesk 现名 **WorkBuddyDesk**。已有用户请保留原安装目录。旧客户端仍能检查更新，发布页中同版本的旧名安装包用于兼容，两份安装包内容一致。
+- BuddyDesk 现名 **WorkBuddyDesk**。仓库已迁至 [Calen-L/workbuddydesk](https://github.com/Calen-L/workbuddydesk)。已有用户请保留原安装目录，无需重新安装。旧客户端仍能检查更新，发布页中同版本的旧名安装包用于兼容，两份安装包内容一致。
 - 「设置 → 系统与维护」集中管理版本与更新、历史版本、数据备份与恢复、存储与日志和关于信息。网关 v2.9.6 是内置组件版本。
 - 从正式版原目录升级后，桌面端可凭完整缓存恢复 1.1.7，服务器可凭升级快照恢复 1.0.2。仅在前版文件校验通过时提供恢复。确认后程序会重启，保留当前账号、配置与用量。全新安装没有历史版本。
 - 模型参数在「模型目录 → 批量操作与参数」调整。请求保护位于「设置 → 模型与路由」，默认关闭，适用于 Python 网关。服务器固定使用 Python。
@@ -83,7 +83,7 @@ systemctl --user status buddydesk-server
 ssh -N -L 8790:127.0.0.1:8790 用户名@服务器地址
 ```
 
-保持 SSH 连接，在自己电脑的浏览器打开 `http://127.0.0.1:8790`。如需长期使用独立管理域名，请参考[受限 HTTPS 管理站点配置](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.3)。
+保持 SSH 连接，在自己电脑的浏览器打开 `http://127.0.0.1:8790`。如需长期使用独立管理域名，请参考[受限 HTTPS 管理站点配置](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3)。
 
 ### 3. 配置公网 API
 
@@ -105,7 +105,7 @@ location /v1/ {
 }
 ```
 
-反向代理在容器或另一台主机上时，`127.0.0.1` 指向代理自身。请按[完整部署教程](https://github.com/Calen-L/buddydesk-releases/releases/tag/server-v1.0.3)配置网关私有地址和访问限制。
+反向代理在容器或另一台主机上时，`127.0.0.1` 指向代理自身。请按[完整部署教程](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3)配置网关私有地址和访问限制。
 
 </details>
 
