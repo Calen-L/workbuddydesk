@@ -8,7 +8,7 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 
 | 版本 | 安装平台 | 直接下载 | 文件校验 |
 | --- | --- | --- | --- |
-| [桌面版 1.1.8](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.8) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.8/WorkBuddyDesk-Setup-1.1.8-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.8/WorkBuddyDesk-Setup-1.1.8-x64.exe.sha256) |
+| [桌面版 1.1.9](https://github.com/Calen-L/workbuddydesk/releases/tag/v1.1.9) | Windows x64 | [下载桌面版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.9/WorkBuddyDesk-Setup-1.1.9-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/v1.1.9/WorkBuddyDesk-Setup-1.1.9-x64.exe.sha256) |
 | [服务器版 1.0.3](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3) | Linux x64 / ARM64 | [下载 Linux 压缩包](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-1.0.3-linux.tar.gz.sha256) |
 | [服务器版 1.0.3](https://github.com/Calen-L/workbuddydesk/releases/tag/server-v1.0.3) | Windows x64 | [下载服务器版 EXE](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe) | [SHA-256](https://github.com/Calen-L/workbuddydesk/releases/download/server-v1.0.3/WorkBuddyDesk-Server-Setup-1.0.3-x64.exe.sha256) |
 
@@ -28,12 +28,11 @@ WorkBuddyDesk 把模型账号接入统一的 API 网关，方便你在兼容 Ope
 | 关闭网关 | 停止本机网关，可在客户端重新启动 | 暂停对外调用，管理网页保持在线，可随时恢复 |
 | 版本更新 | 在客户端检查、下载并一键安装 | 在网页检查和下载对应平台的安装包，手动升级 |
 
-### 本次更新
+### 桌面版 1.1.9 更新
 
-- BuddyDesk 现名 **WorkBuddyDesk**。仓库已迁至 [Calen-L/workbuddydesk](https://github.com/Calen-L/workbuddydesk)。已有用户请保留原安装目录，无需重新安装。旧客户端仍能检查更新，发布页中同版本的旧名安装包用于兼容，两份安装包内容一致。
-- 「设置 → 系统与维护」集中管理版本与更新、历史版本、数据备份与恢复、存储与日志和关于信息。网关 v2.9.6 是内置组件版本。
-- 从正式版原目录升级后，桌面端可凭完整缓存恢复 1.1.7，服务器可凭升级快照恢复 1.0.2。仅在前版文件校验通过时提供恢复。确认后程序会重启，保留当前账号、配置与用量。全新安装没有历史版本。
-- 模型参数在「模型目录 → 批量操作与参数」调整。请求保护位于「设置 → 模型与路由」，默认关闭，适用于 Python 网关。服务器固定使用 Python。
+- 客户端现直接访问 [Calen-L/workbuddydesk](https://github.com/Calen-L/workbuddydesk)。原 1.1.7 和 1.1.8 用户可点击右下角「检查更新 → 一键更新」，无需先安装中间版本。
+- 更新时优先复用本地安装包缓存。缓存完整且保留原安装目录时，可在「设置 → 系统与维护 → 历史版本」恢复升级前的桌面版。恢复时保留当前账号、配置和用量。
+- 发布页保留 BuddyDesk 旧文件名供旧客户端使用，两个名称的安装包内容一致。内置网关仍为 v2.9.6，服务器版仍为 1.0.3。
 
 ## 桌面版安装
 
